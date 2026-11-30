@@ -1,8 +1,8 @@
 siteData.lecture_notation_carree = [
     {
-        titre: "Exemple 1 : Kyrie de la messe VIII",
+        /*titre: "Exemple 1 : Kyrie de la messe VIII",
         description: "Cliquez ou survolez les notes de la partition ci-dessous pour entendre leur hauteur et afficher leur nom.",
-        /*audioGlobal: "audio/kyrie_global.mp3", // Optionnel : un audio global de la pièce*/
+        audioGlobal: "audio/kyrie_global.mp3", // Optionnel : un audio global de la pièce
         imageGlobale: "images/maria.png", // Ton image de partition en notation carrée
         zones: [
             
@@ -167,7 +167,7 @@ siteData.lecture_notation_carree = [
         { nom: "Sol", x: 73.2, y: 89.7, w: 1.4, h: 1.4, audio: "audio/notes/sol1ou.mp3" },
         { nom: "La", x: 75.2, y: 88.8, w: 1.4, h: 1.3, audio: "audio/notes/la2ou.mp3" },
         { nom: "La", x: 78.6, y: 88.7, w: 1.5, h: 1.1, audio: "audio/notes/la2a.mp3" },
-        { nom: "Sol", x: 79.9, y: 89.8, w: 1.7, h: 1.2, audio: "audio/notes/sol1a.mp3" }
+        { nom: "Sol", x: 79.9, y: 89.8, w: 1.7, h: 1.2, audio: "audio/notes/sol1a.mp3" }*/
     ]
     }
 ];
